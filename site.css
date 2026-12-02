@@ -65,3 +65,10 @@
 .product-qa summary{min-height:48px;padding:10px 0;cursor:pointer;font-size:16px;font-weight:750;color:var(--green)}
 .product-qa[open]{padding-bottom:10px}
 @media print{.material-facts{break-inside:avoid}.product-qa>summary{display:none}.product-qa>div{display:block}}
+
+.offline-banner{max-width:1076px;margin:10px auto 0;padding:10px 14px;background:#edf4ef;border:1px solid #d5e5db;border-radius:10px;color:#28584f;font-size:14px}
+.offline-banner>div{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px}
+.offline-banner strong{font-size:14px}.offline-banner button{min-height:44px;padding:5px 12px;border:1px solid #b6cfc4;border-radius:8px;background:#fff;color:#28584f;font-size:14px;font-weight:650}
+.offline-banner details{margin-top:3px}.offline-banner summary{cursor:pointer;min-height:32px;display:list-item;line-height:32px}.offline-banner p{margin:4px 0 0;color:#526168}
+@media(max-width:700px){.offline-banner{margin:8px 12px 0;padding:8px 12px}.offline-banner>div{gap:3px 9px}}
+@media print{.offline-banner{display:none!important}}
